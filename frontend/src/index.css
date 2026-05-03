@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  max-width: 100%;
+  border: none;
+  margin: 0;
+  text-align: left;
+  display: block;
+}
+
+/* ─── DARK MODE VARIABLES ──────────────────────────────────────────────── */
+:root {
+  --bg-primary: #f7f7f7;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-sidebar: #2d2c55;
+  --text-primary: #1a1d2e;
+  --text-secondary: #5f6678;
+  --text-muted: #9ca3af;
+  --border-color: #e5e7eb;
+  --input-bg: #ffffff;
+  --topbar-bg: #ffffff;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --accent: #6c7ae0;
+  --accent-light: #e3e8ff;
+  --danger: #f72d73;
+  --success: #22b693;
+  --transition: all 0.3s ease;
+}
+
+html.dark {
+  --bg-primary: #12131f;
+  --bg-secondary: #1a1b2e;
+  --bg-card: #1f2035;
+  --bg-sidebar: #111222;
+  --text-primary: #e8eaf0;
+  --text-secondary: #9ca3c7;
+  --text-muted: #6b7280;
+  --border-color: #2e3050;
+  --input-bg: #252740;
+  --topbar-bg: #1a1b2e;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --accent: #7b8cff;
+  --accent-light: #2a2f5a;
+  --danger: #f75c8d;
+  --success: #34d399;
+  --transition: all 0.3s ease;
+}
+
+html.dark body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* ─── SCROLLBAR DARK MODE ───────────────────────────────────────────────── */
+html.dark ::-webkit-scrollbar {
+  width: 6px;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
